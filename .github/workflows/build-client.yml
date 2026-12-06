@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
     inputs:
       server_url:
-        description: 'Backend Server URL (e.g., wss://your-render-url.com)'
+        description: 'Backend Server URL'
         required: true
         default: 'wss://your-backend-url.onrender.com'
 
